@@ -12,3 +12,4 @@
 9.	APB4 supports protected access.
 10.	Random PSLVERR insertion.
 11.	Flexibility to send completely configured data.
+12.	In APB every transfer takes at least two cycles(Setup Phase and Access Phase).
