@@ -1,3 +1,1 @@
-| sagar | sagar |  
-|----|----|
-|sagar|sagar|
+.
